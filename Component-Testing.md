@@ -1,8 +1,9 @@
 All noflo-rdf-components should have unit tests covering both the expected paths and error paths.  For testing, we are currently using the [Mocha library](https://mochajs.org/) with the [Chai assertion library](http://chaijs.com/), and [Sinon.js](http://sinonjs.org/) spies and stubs.  We are using the Istanbul library to track code coverage. 
 
 To get started the first time, install mocha and Istanbul if you have not already done so: 
-> sudo npm install -g mocha
-> sudo npm install -g istanbul
+    
+    sudo npm install -g mocha
+    sudo npm install -g istanbul
 
 Next, check out the noflo-rdf-components repository and install its dependent components: 
     git clone https://github.com/rdf-pipeline/noflo-rdf-components.git
