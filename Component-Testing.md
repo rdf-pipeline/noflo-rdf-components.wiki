@@ -18,7 +18,7 @@ At this point, you are ready to run mocha:
 
 This should execute the current test suite of tests, located in the noflo-rdf-components/tests directory. To run a single test: 
     
-    mocha test/&lgbt;Test File&gtbt;
+    mocha test/<Test File>
 
 To see the code coverage of the tests, run Istanbul and bring the results up in your preferred browser: 
        
