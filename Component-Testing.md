@@ -16,4 +16,10 @@ At this point, you are ready to run mocha:
     cd noflo-rdf-components
     mocha
 
-This should execute the current test suite of tests, located in the noflo-rdf-components/tests directory.
+This should execute the current test suite of tests, located in the noflo-rdf-components/tests directory. 
+
+To see the code coverage of the tests, run Istanbul and bring the results up in your preferred browser: 
+       
+    cd noflo-rdf-components
+    istanbul cover _mocha -- -R spec
+    open coverage/lcov-report/index.html 
