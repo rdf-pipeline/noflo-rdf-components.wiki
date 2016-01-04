@@ -6,11 +6,13 @@ To get started the first time, install mocha and Istanbul if you have not alread
     sudo npm install -g istanbul
 
 Next, check out the noflo-rdf-components repository and install its dependent components: 
+    
     git clone https://github.com/rdf-pipeline/noflo-rdf-components.git
     cd noflo-rdf-components
     npm install 
 
 At this point, you are ready to run mocha: 
+    
     cd noflo-rdf-components
     mocha
 
