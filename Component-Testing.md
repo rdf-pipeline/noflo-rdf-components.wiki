@@ -35,3 +35,8 @@ Node.js and Mocha are incredibly flexible.  However, following some conventions 
 Noflo-rdf-component tests should be created with the name of the component being tested, followed by the name of the framework it is intended to run with.  For instance, the test for base-node.js is named test/base-node-mocha.js in the current test suite.    There should be a one to one component-to-unit test file match.  If you extend component, please update its unit test.  If you write a new component, please create the unit test at the same time.
 
 ### Test Assertions
+
+Although Mocha allows you to use any assertion library you want, for this project, we are standardizing on the Chai assertion library.  Chai is widely recognized as one of the most complete and most flexible of the BDD/TDD driven assertion libraries available today.  Its capabilities include support for natural language style checks, support for promises, integration with Sinon spies, and more. 
+
+Chai provides multiple ways to write the same check - assert, expect, and should. 
+To get the benefits of natural language and more self-documenting code, where possible, the order of preference is to use the should API first, then expect API if a check if not possible with the should API.  The assert API is the least natural language like, so should be used most sparingly. 
