@@ -25,3 +25,11 @@ To see the code coverage of the tests, run Istanbul and bring the results up in 
     cd noflo-rdf-components
     istanbul cover _mocha -- -R spec
     open coverage/lcov-report/index.html 
+
+## Developing Tests
+
+Node.js and Mocha are incredibly flexible.  However, following some conventions makes it easier to support our code base.  This section describes the recommendations on developer conventions.
+
+### Test File Naming Conventions
+
+Noflo-rdf-component tests should be created with the name of the component being tested, followed by the name of the framework it is intended to run with.  For instance, the test for base-node.js is named test/base-node-mocha.js in the current test suite.    There should be a one to one component-to-unit test file match.  If you extend component, please update its unit test.  If you write a new component, please create the unit test at the same time.
