@@ -39,7 +39,7 @@ Noflo-rdf-component tests should be created with the name of the component being
 Although Mocha allows you to use any assertion library you want, for this project, we are standardizing on the [Chai assertion library](http://chaijs.com/).  Chai is widely recognized as one of the most complete and most flexible of the BDD/TDD driven assertion libraries available today.  Its capabilities include support for natural language style checks, support for promises, integration with Sinon spies, extensibility with custom plugins, and more. 
 
 Chai provides multiple ways to write the same check - [assert](http://chaijs.com/api/assert/), [expect](http://chaijs.com/api/expect/), and [should](http://chaijs.com/api/should/) APIs. 
-To get the benefits of natural language and more self-documenting code, where possible, the order of preference is to use the BDD APIs - should and expect API first.  The assert API, although classic in computer science, is the least natural language like, so should be used sparingly. 
+To get the benefits of natural language and more self-documenting code, where possible, the order of preference is to use the BDD APIs - should and expect APIs first.  The assert API, although classic in computer science, is the least natural language-like, so should be used sparingly. 
 
 The [base-node-mocha.js](https://raw.githubusercontent.com/rdf-pipeline/noflo-rdf-components/master/test/base-node-mocha.js) file provides a fairly simple test suite with examples of many of the common Chai assertions. 
 
